@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
+</head>
+<body>
+
+    <main>
+
+        <div id="pantalla">0</div>
+
+        <div id="rectangulo">
+
+            <input type="button" value="7" class="botones">
+            <input type="button" value="8" class="botones">
+            <input type="button" value="9" class="botones">
+            <input type="button" value="÷" id="dividir">
+
+            <input type="button" value="4" class="botones">
+            <input type="button" value="5" class="botones">
+            <input type="button" value="6" class="botones">
+            <input type="button" value="×" id="multiplicacion">
+
+            <input type="button" value="1" class="botones">
+            <input type="button" value="2" class="botones">
+            <input type="button" value="3" class="botones">
+            <input type="button" value="-" id="resta">
+
+            <input type="button" value="0" class="botones">
+            <input type="button" value="+" id="suma">
+            <input type="button" value="⌫" id="del">
+
+            <input type="button" value="=" id="igual">
+
+        </div>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

@@ -1,0 +1,158 @@
+CALCULADORA WEB CON FLASK
+
+REQUISITOS
+
+* Python 3.10 o superior.
+* Conexión a internet para instalar Flask la primera vez.
+
+---
+
+1. DESCARGAR EL PROYECTO
+
+Clona el repositorio:
+
+git clone https://github.com/juan-Diego-code/Calculadora-con-Flask.git
+
+O descárgalo como archivo ZIP desde GitHub y extráelo.
+
+---
+
+2. ABRIR UNA TERMINAL EN LA CARPETA DEL PROYECTO
+
+La estructura debe verse así:
+
+Calculadora/
+├── app.py
+├── templates/
+│   └── index.html
+└── static/
+├── estilos.css
+└── script.js
+
+---
+
+3. VERIFICAR QUE PYTHON ESTÁ INSTALADO
+
+Windows:
+
+python --version
+
+o
+
+py --version
+
+macOS / Linux:
+
+python3 --version
+
+Si aparece una versión de Python, continúa con el siguiente paso.
+
+---
+
+4. INSTALAR FLASK
+
+Windows:
+
+python -m pip install flask
+
+o
+
+py -m pip install flask
+
+macOS / Linux:
+
+python3 -m pip install flask
+
+---
+
+5. EJECUTAR LA APLICACIÓN
+
+Windows:
+
+python app.py
+
+o
+
+py app.py
+
+macOS / Linux:
+
+python3 app.py
+
+---
+
+6. ABRIR LA CALCULADORA
+
+Cuando Flask inicie correctamente aparecerá un mensaje similar a:
+
+* Running on http://127.0.0.1:8000
+
+Abre el navegador y entra a:
+
+http://127.0.0.1:8000
+
+o
+
+http://localhost:8000
+
+---
+
+7. DETENER LA APLICACIÓN
+
+En la terminal donde se está ejecutando Flask presiona:
+
+Ctrl + C
+
+Esto detendrá el servidor. El proyecto no se elimina ni pierde información.
+
+---
+
+SOLUCIÓN DE PROBLEMAS
+
+Error: command not found: pip
+
+macOS / Linux:
+
+python3 -m pip install flask
+
+Windows:
+
+python -m pip install flask
+
+---
+
+Error: ModuleNotFoundError: No module named 'flask'
+
+Instala Flask:
+
+python3 -m pip install flask
+
+o en Windows:
+
+python -m pip install flask
+
+---
+
+Error al abrir http://127.0.0.1:5000
+
+Este proyecto utiliza el puerto 8000.
+
+Utiliza:
+
+http://127.0.0.1:8000
+
+o
+
+http://localhost:8000
+
+---
+
+ARCHIVO REQUIREMENTS.TXT (OPCIONAL)
+
+Puedes crear un archivo llamado requirements.txt con el siguiente contenido:
+
+flask
+
+Luego cualquier usuario podrá instalar las dependencias con:
+
+pip install -r requirements.txt
